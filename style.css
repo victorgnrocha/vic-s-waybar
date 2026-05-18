@@ -1,0 +1,97 @@
+
+* {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: normal;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+window#waybar {
+  border-bottom: none;
+  background: transparent;
+}
+
+window#waybar>box {
+  background: #222020;
+  border-radius: 100px;
+  min-width: 200px;
+}
+#workspaces {
+
+}
+
+#workspaces button {
+  background: #222020;
+  border-radius: 50px;
+  min-width: 18px;
+  border: none;
+  margin-right: 5px;
+    margin-top: 10px;
+      margin-bottom: 10px;
+      margin-right: 5px;
+  transition: all 0.3s ease;
+}
+
+#workspaces button.active {
+  background: linear-gradient(135deg, #dad735 0%,rgb(255, 123, 0) 100%);
+  border-radius: 30%;
+  min-width: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-right: 5px;
+  transition: all 0.3s ease;
+}
+
+#workspaces button:hover {
+  background: #222020;
+  border: none;
+  box-shadow: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  border: none;
+  box-shadow: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#clock {
+  padding: 0 10px;
+}
+
+#battery,
+#network {
+  padding: 0 6px;
+}
+
+.modules-left {
+  background: #222020;
+  border-radius: 100px 0 0 100px;
+  padding: 0 12px 0 16px;
+}
+
+.modules-center {
+  background: #222020;
+  padding: 0 12px;
+}
+
+.modules-right {
+  background: #222020;
+  border-radius: 0 100px 100px 0;
+  padding: 0 14px;
+}
+
+#custom-spotify {
+  color: #1db954;
+  padding: 0 8px;
+}
+
+#network {
+  color: #c75ed4;
+}
+
+#battery {
+  color: #3c7ec9;
+}

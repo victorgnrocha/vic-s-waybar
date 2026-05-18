@@ -1,0 +1,52 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "margin-top": 6,
+  "margin-left": 600,
+  "margin-right": 600,
+  "exclusive-zone": 40,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["network", "battery", "custom/spotify",  "image#umbreon"],
+
+  "clock": {
+    "format": "{:%a, %d. %b  %H:%M}"
+  },
+
+  "hyprland/workspaces": {
+    "format": "{id}",
+    "on-click": "activate",
+    "sort-by-number": true,
+    "persistent-workspaces": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+    },
+  },
+
+  "network": {
+    "format-wifi": " ",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪"
+  },
+
+  "battery": {
+    "format": " "
+  },
+
+  "image#umbreon": {
+    "exec": "/home/vrrocha/.config/waybar/scripts/umbreon.sh",
+    "size": 56,
+    "interval": 0.08,
+    "tooltip": false
+  },
+  "custom/spotify" : {
+    "exec": "/home/vrrocha/.config/waybar/scripts/spotify.sh",
+    "size": 32,
+    "interval": 0.08,
+    "tootltip": false,
+    "return-type": "json"
+  }
+}
