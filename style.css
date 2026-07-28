@@ -14,7 +14,8 @@ window#waybar {
 window#waybar>box {
   background: #222020;
   border-radius: 100px;
-  min-width: 200px;
+  min-width: 200px
+  ;
 }
 #workspaces {
 
